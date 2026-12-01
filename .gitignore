@@ -1,0 +1,10 @@
+origem-chatgpt/
+origem-codex/
+landing-realize/node_modules/
+landing-realize/dist/
+landing-realize/_modelo-photon-nao-usado/
+.env
+.env.*
+*.log
+*.err
+.DS_Store

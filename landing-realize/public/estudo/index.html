@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realize Filmes — estudo do logotipo RLZ</title>
+  <meta name="description" content="O monograma RLZ aprovado, refeito em vetor, e a Opção A Noir Cinema usada na página da Realize Filmes.">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --ink: #fffbf2;
+      --muted: #bdbab3;
+      --accent: #ed171b;
+      --line: #fffbf228;
+      --paper: #fffbf2;
+      --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Segoe UI", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.5;
+    }
+
+    a { color: inherit; }
+
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    header, main, footer { padding-inline: 6vw; }
+
+    header { padding-block: 2.5rem 1.5rem; }
+
+    .kicker {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-inline-size: 16ch;
+      font-family: var(--display);
+      font-size: clamp(2.2rem, 1.2rem + 3vw, 4rem);
+      font-weight: 500;
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+
+    .lede {
+      max-inline-size: 42rem;
+      margin: 1rem 0 0;
+      color: var(--muted);
+      font-size: 1.15rem;
+      text-wrap: pretty;
+    }
+
+    .choice {
+      display: inline-block;
+      margin-block-start: 1.25rem;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid var(--accent);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    main { padding-block-end: 4rem; }
+
+    section { padding-block: 2rem; border-top: 1px solid var(--line); }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-family: var(--display);
+      font-size: clamp(1.6rem, 1.2rem + 1vw, 2.2rem);
+      font-weight: 500;
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+
+    p, li { max-inline-size: 65ch; text-wrap: pretty; }
+
+    .pair {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+      gap: 1rem;
+      margin-block-start: 1.25rem;
+    }
+
+    figure { margin: 0; }
+
+    figcaption {
+      margin-block-start: 0.55rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .stage {
+      display: grid;
+      place-items: center;
+      min-block-size: 14rem;
+      padding: 1.5rem;
+    }
+
+    .stage img { width: min(100%, 22rem); height: auto; }
+
+    .dark { background: #0a0a0a; }
+    .light { background: var(--paper); }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem 2.5rem;
+      margin: 1.25rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .stats strong {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(1.8rem, 1.2rem + 1.5vw, 2.6rem);
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .stats span { color: var(--muted); font-size: 0.85rem; }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+      gap: 1rem;
+      margin-block-start: 1rem;
+    }
+
+    article {
+      padding: 1rem;
+      border: 1px solid var(--line);
+    }
+
+    article h3 {
+      margin: 0 0 0.35rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    article p { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+    .chosen { border-color: var(--accent); }
+
+    .swatches { display: flex; gap: 0.4rem; margin-block-start: 0.8rem; }
+
+    .swatches span {
+      flex: 1;
+      min-block-size: 2.2rem;
+      border: 1px solid #fffbf240;
+    }
+
+    .a1 { background: #0a0a0a; }
+    .a2 { background: #fffbf2; }
+    .a3 { background: #ed171b; }
+    .a4 { background: #bdbab3; }
+    .b1 { background: #ffeec8; }
+    .b2 { background: #1e1e1c; }
+    .b3 { background: #d4151a; }
+    .b4 { background: #6f6b63; }
+    .c1 { background: #0e1713; }
+    .c2 { background: #f1e8d3; }
+    .c3 { background: #e2401f; }
+    .c4 { background: #8e9a8f; }
+
+    footer {
+      padding-block: 1.5rem 2.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="kicker">STUDIO PHOTON · Realize Filmes · Belém do Pará</p>
+    <h1>O RLZ, do desenho aprovado ao vetor da página.</h1>
+    <p class="lede">O monograma não foi redesenhado. O mesmo RLZ, com o ponto vermelho e o nome embaixo, foi reconstruído em vetor para ficar nítido em qualquer tamanho.</p>
+    <p class="choice">Na página: Opção A · Noir Cinema</p>
+  </header>
+  <main>
+    <section aria-labelledby="antes-depois">
+      <h2 id="antes-depois">Antes e depois</h2>
+      <p>À esquerda, o arquivo aprovado. À direita, o vetor usado na landing. As formas, as proporções e o vermelho <strong>#ED171B</strong> permanecem.</p>
+      <div class="pair">
+        <figure>
+          <div class="stage dark">
+            <img src="./original-rlz.png" width="1672" height="941" alt="Logotipo original aprovado: monograma RLZ branco com ponto vermelho e o nome Realize Filmes, sobre fundo preto.">
+          </div>
+          <figcaption>Original aprovado, PNG.</figcaption>
+        </figure>
+        <figure>
+          <div class="stage dark">
+            <img src="../brand/rlz-logo-completo-claro.svg" width="540" height="302" alt="O mesmo logotipo RLZ reconstruído em vetor, branco com ponto vermelho, sobre fundo preto.">
+          </div>
+          <figcaption>Vetor da página, para fundo escuro.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section aria-labelledby="medida">
+      <h2 id="medida">O que a melhoria fez</h2>
+      <p>O contorno foi medido no PNG e refeito com retas e curvas. O nome “REALIZE FILMES” também virou desenho, letra por letra, sem depender de uma fonte. Há versão branca para fundo escuro e versão preta para fundo claro.</p>
+      <ul class="stats">
+        <li><strong>0,10 px</strong><span>desvio médio</span></li>
+        <li><strong>0,29 px</strong><span>percentil 95</span></li>
+        <li><strong>1,4 px</strong><span>maior desvio</span></li>
+      </ul>
+      <p>A medida usa o PNG de 1672×941. O desvio maior fica nos cantos que o original arredondava por causa do antisserrilhamento. No vetor, esses cantos ficaram vivos.</p>
+    </section>
+    <section aria-labelledby="opcoes">
+      <h2 id="opcoes">Três caminhos de cor. Um ficou na página.</h2>
+      <div class="options">
+        <article class="chosen">
+          <h3>A · Noir Cinema</h3>
+          <p>Preto cinema, off-white e o vermelho do logo. Títulos em serifa, texto em grotesco. É a página que está no ar.</p>
+          <div class="swatches" aria-hidden="true">
+            <span class="a1"></span>
+            <span class="a2"></span>
+            <span class="a3"></span>
+            <span class="a4"></span>
+          </div>
+        </article>
+        <article>
+          <h3>B · Creme Papel</h3>
+          <p>Fundo claro de papel, serifa itálica e rótulos em mono. Ficou como estudo.</p>
+          <div class="swatches" aria-hidden="true">
+            <span class="b1"></span>
+            <span class="b2"></span>
+            <span class="b3"></span>
+            <span class="b4"></span>
+          </div>
+        </article>
+        <article>
+          <h3>C · Rio Pará</h3>
+          <p>Verde-rio, areia e um vermelho de urucum, com grotesco largo. Ficou como estudo.</p>
+          <div class="swatches" aria-hidden="true">
+            <span class="c1"></span>
+            <span class="c2"></span>
+            <span class="c3"></span>
+            <span class="c4"></span>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="claro">
+      <h2 id="claro">O mesmo desenho no claro</h2>
+      <figure>
+        <div class="stage light">
+          <img src="../brand/rlz-logo-completo-escuro.svg" width="540" height="302" alt="Logotipo RLZ em preto com ponto vermelho, para fundo claro.">
+        </div>
+        <figcaption>Versão escura do vetor, para a faixa clara do rodapé.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <p>A landing está em <a href="../pt/">português</a>, com inglês e italiano no mesmo endereço. STUDIO PHOTON, 01 de dezembro de 2026.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documento Mestre · Realize Filmes</title>
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --ink: #fffbf2;
+      --muted: #bdbab3;
+      --accent: #ed171b;
+      --line: #fffbf228;
+      --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Segoe UI", system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.5;
+      text-align: start;
+    }
+
+    .skip-link {
+      position: absolute;
+      inset-inline-start: 1rem;
+      inset-block-start: -5rem;
+      z-index: 10;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 0.75rem 1rem;
+    }
+
+    .skip-link:focus { inset-block-start: 1rem; }
+
+    a { color: inherit; }
+
+    a:focus-visible,
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .mast {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 2.5rem 6vw 1.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .logo {
+      width: min(16rem, 70vw);
+      height: auto;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .meta strong {
+      display: block;
+      margin-block-start: 0.35rem;
+      color: var(--ink);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    nav {
+      padding: 0.85rem 6vw;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+
+    nav a:hover { color: var(--ink); }
+
+    main {
+      padding: 2.5rem 6vw 4rem;
+    }
+
+    article {
+      max-inline-size: 72rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-family: var(--display);
+      font-size: clamp(2.4rem, 1.4rem + 3vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+
+    .lede {
+      max-inline-size: 42rem;
+      margin: 0 0 2.5rem;
+      color: var(--muted);
+      font-size: 1.15rem;
+      text-wrap: pretty;
+    }
+
+    section {
+      padding-block: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 0.85rem;
+      font-family: var(--display);
+      font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem);
+      font-weight: 500;
+      line-height: 1.15;
+      text-wrap: balance;
+    }
+
+    p, li {
+      max-inline-size: 65ch;
+      text-wrap: pretty;
+    }
+
+    p { margin: 0 0 0.9rem; }
+
+    ol, ul { margin: 0; padding-inline-start: 1.25rem; }
+
+    li + li { margin-block-start: 0.65rem; }
+
+    code {
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+
+    .table-wrap {
+      overflow: auto;
+      max-inline-size: 100%;
+      margin-block: 1rem 0.25rem;
+    }
+
+    table {
+      border-collapse: collapse;
+      min-inline-size: 28rem;
+    }
+
+    caption {
+      caption-side: top;
+      margin-block-end: 0.6rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: start;
+      text-wrap: pretty;
+    }
+
+    th, td {
+      padding: 0.7rem 1rem 0.7rem 0;
+      border-bottom: 1px solid var(--line);
+      text-align: start;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    td:first-child { font-weight: 600; }
+
+    .paths {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .paths li {
+      max-inline-size: none;
+      padding-block: 0.45rem;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+
+    .status {
+      display: inline-block;
+      margin-inline-start: 0.4rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 1.5rem 6vw 2.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="mast">
+    <img
+      class="logo"
+      src="landing-realize/public/brand/rlz-logo-completo-claro.svg"
+      width="540"
+      height="302"
+      alt="Realize Filmes"
+      fetchpriority="high"
+    >
+    <p class="meta">
+      STUDIO PHOTON
+      <strong>Documento Mestre · 01 dez 2026</strong>
+    </p>
+  </header>
+  <nav aria-label="Seções do documento">
+    <ul>
+      <li><a href="#o-que-e">O que é</a></li>
+      <li><a href="#onde">Onde está</a></li>
+      <li><a href="#decisoes">Decisões</a></li>
+      <li><a href="#landing">Landing</a></li>
+      <li><a href="#texto">Texto da página</a></li>
+      <li><a href="#logos">Logos</a></li>
+      <li><a href="#proximo">Próximo passo</a></li>
+    </ul>
+  </nav>
+  <main id="conteudo">
+    <article>
+      <h1>Realize Filmes</h1>
+      <p class="lede">Cânone deste trabalho. A nota do cérebro só aponta para cá. Se divergir, este arquivo vence.</p>
+
+      <section id="o-que-e" aria-labelledby="h-oque">
+        <h2 id="h-oque">O que é</h2>
+        <p>Página da produtora Realize Filmes, de Belém do Pará, para vender os serviços do STUDIO PHOTON por lá. O desenho do logo veio antes. O planejamento da página foi feito no ChatGPT em 20 e 21 de novembro de 2026 e não tinha sido gravado neste cliente nem no cérebro.</p>
+      </section>
+
+      <section id="onde" aria-labelledby="h-onde">
+        <h2 id="h-onde">Onde está a cópia</h2>
+        <p>Pasta do cliente: <code>C:\TheMASTERBeck\TheAgency Studio Photon\clients\Realize Filmes</code></p>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="pastas-caption">
+          <table>
+            <caption id="pastas-caption">Pastas desta conta</caption>
+            <thead>
+              <tr>
+                <th scope="col">Pasta</th>
+                <th scope="col">O que guarda</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><code>landing-realize\</code></th>
+                <td>Landing oficial desde 01/12/2026: base da landing do STUDIO PHOTON com a marca Realize</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>estudos\</code></th>
+                <td>Logos separados para achar rápido, inclusive o RLZ em vetor em <code>logo-melhorado\</code></td>
+              </tr>
+              <tr>
+                <th scope="row"><code>origem-chatgpt\</code></th>
+                <td>Material de origem do ChatGPT. O site com painel foi apagado por ordem do Mestre</td>
+              </tr>
+              <tr>
+                <th scope="row"><code>origem-codex\</code></th>
+                <td>Material de origem do Codex. A página estática foi apagada por ordem do Mestre</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Origem, deixada no lugar:</p>
+        <ul class="paths">
+          <li><code>C:\Users\Usuário\OneDrive\Documenti\ChatGPT\Realize Filmes Logo</code></li>
+          <li><code>C:\Users\Usuário\Documents\Codex\2026-11-20\new-chat</code></li>
+          <li><code>C:\Users\Usuário\Downloads\Logo minimalista Realize Filmes com monograma RLZ.png</code></li>
+        </ul>
+      </section>
+
+      <section id="decisoes" aria-labelledby="h-dec">
+        <h2 id="h-dec">Decisões já tomadas</h2>
+        <ol>
+          <li>Só o monograma <strong>RLZ</strong> está aprovado. Em 01/12/2026 o Mestre escolheu a Opção A, Noir Cinema, para cor, fonte e layout da página.</li>
+          <li>Não redesenhar o logo aprovado.</li>
+          <li>A página usa o material do STUDIO PHOTON (<code>STUDIO-PHOTON\thiago-beck</code> e os filmes de <code>DoPSite-films-1</code> e <code>DoPSite-films-2</code>). Títulos, ordem, créditos e notas de autoria permanecem. RAM Monster é autoral, não campanha oficial. Em 01/12/2026 o Mestre confirmou que os filmes e a trajetória do Thiago ficam na página da Realize.</li>
+          <li>A marca de apresentação na página é Realize Filmes. E-mail, WhatsApp e Instagram do Photon não entram. Os contatos da Realize ficam vazios até o Mestre passar.</li>
+          <li>A referência visual é <a href="https://www.jasonbergh.com/">jasonbergh.com</a>. O back-end dela não foi copiado.</li>
+          <li>A praça escrita na página é Belém, Pará, Brasil.</li>
+          <li>A landing está publicada em <a href="https://thetbec.github.io/realize-filmes/pt/">thetbec.github.io/realize-filmes/pt/</a>. O repositório é <a href="https://github.com/theTBeck/realize-filmes">theTBeck/realize-filmes</a>. O estudo do logotipo está em <a href="https://thetbec.github.io/realize-filmes/estudo/">/estudo/</a>.</li>
+        </ol>
+      </section>
+
+      <section id="landing" aria-labelledby="h-land">
+        <h2 id="h-land">Landing oficial</h2>
+        <p>Em 01/12/2026 a landing oficial passou a ser <code>landing-realize\</code> (base da landing do STUDIO PHOTON com a marca Realize, Opção A Noir Cinema, logo RLZ em vetor de <code>estudos\logo-melhorado\</code>). As duas peças antigas — a página estática <code>origem-codex\realize-lp\</code> e o site com painel <code>origem-chatgpt\realize-filmes\</code> — foram apagadas por ordem do Mestre. Os filmes e a trajetória do Thiago ficam na página por decisão dele.</p>
+      </section>
+
+      <section id="texto" aria-labelledby="h-texto">
+        <h2 id="h-texto">Texto que a página já carrega</h2>
+        <ul>
+          <li>Abertura do site: “Imagem com narrativa.”</li>
+          <li>Linha de cima: “REALIZE FILMES · FILMES · IMAGENS · NARRATIVAS”.</li>
+          <li>Oferta: cinema publicitário, reality, entretenimento live action, cinema com IA, VFX, 3D motion blockout, web e e-commerce.</li>
+          <li>Apresentação: cinema desde 2003, produções na Europa e na América do Sul, e hoje direção de fotografia, VFX, 3D e IA para marcas.</li>
+          <li>16 frentes: publicidade, packshot, food, ficção, documentário, música, moda, automotivo, corporativo, arquitetura, turismo, esporte, reality, educação, arte e social.</li>
+          <li>35 projetos importados, entre eles Sony BRAVIA, Cup Noodles, RAM Monster, Steve Spiegel e os realities da Honda.</li>
+          <li>Contagem registrada na entrega: 5 destaques, 30 entradas de acervo, 16 especialidades, 44 serviços, textos em português, inglês e italiano, 112 mídias (52 vídeos e 60 imagens).</li>
+        </ul>
+      </section>
+
+      <section id="logos" aria-labelledby="h-logos">
+        <h2 id="h-logos">Logos</h2>
+        <ul>
+          <li>Aprovado para a página: monograma RLZ branco, ponto vermelho, “REALIZE FILMES” embaixo. Arquivo original em <code>estudos\Logo minimalista Realize Filmes com monograma RLZ.png</code>. Em 01/12/2026 entrou na landing o RLZ em vetor de <code>estudos\logo-melhorado\</code>.</li>
+          <li><code>logo-oficial.jpeg</code>, na raiz desta pasta, é o print do grupo de WhatsApp da mesma marca.</li>
+          <li><code>estudos\Realize-Estudo-02.png</code> é outro desenho, o R com película. Não está aprovado.</li>
+          <li><code>estudos\icon.svg</code> é um símbolo de blocos usado como ícone. Não é o RLZ.</li>
+        </ul>
+      </section>
+
+      <section id="proximo" aria-labelledby="h-prox">
+        <h2 id="h-prox">Próximo passo</h2>
+        <p>Os contatos da Realize (e-mail, WhatsApp e Instagram) ainda estão vazios, à espera do Mestre.</p>
+      </section>
+
+      <section id="limites" aria-labelledby="h-lim">
+        <h2 id="h-lim">O que não misturar</h2>
+        <ul>
+          <li>Contatos do STUDIO PHOTON não são contatos da Realize.</li>
+          <li>O Estudo 02 não substitui o RLZ aprovado.</li>
+          <li>A campanha de prospecção do STUDIO PHOTON, onda Norte, não é este trabalho.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <p>Fonte: <code>DOCUMENTO-MESTRE.md</code> · status <span class="status">recuperado</span> · dono TheMasterBECK · cliente Realize Filmes · marca STUDIO PHOTON</p>
+  </footer>
+</body>
+</html>

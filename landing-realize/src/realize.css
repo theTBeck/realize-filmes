@@ -1,0 +1,53 @@
+/* Realize Filmes — Opção A · Noir Cinema
+   Cores (README + prancha em estudos/logo-melhorado):
+   preto cinema #0A0A0A, off-white #FFFBF2, vermelho Realize #ED171B, cinza pedra #BDBAB3.
+   Fontes: Instrument Serif (títulos) + Inter Tight (texto).
+   Logos SVG com fundo transparente: sem mix-blend-mode. */
+.site-header .brand { display: flex; align-items: center; }
+.brand-logo { height: 42px; width: auto; }
+.hero h1.hero-brand { font-size: 0; line-height: 0; margin: 0; }
+.hero-logo { display: block; width: min(520px, 42vw); height: auto; }
+.hero-lead { margin-top: 18px; max-width: 520px; font-size: 15px; letter-spacing: .04em; text-transform: none; text-shadow: 0 2px 8px #000c; font-family: 'Inter Tight', sans-serif; }
+.intro-section { padding-bottom: 20px; }
+.intro-section .section-heading p { max-width: 560px; font-size: 18px; line-height: 1.6; color: #FFFBF2; }
+.intro-location { color: var(--muted); }
+
+.display-title,
+.section-heading h2,
+.about-section .display-title,
+.process-section .display-title,
+.food-copy .display-title,
+.entertainment-copy .display-title,
+.contact-main .display-title {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.work-section .section-heading h2 {
+  transform: none;
+  letter-spacing: -.025em;
+}
+
+.contact-section { background: #FFFBF2; color: #0A0A0A; }
+.contact-section > .eyebrow { color: #0A0A0A; }
+.contact-arrow { border-color: #0A0A0A60; color: #0A0A0A; }
+.contact-arrow:hover { background: #0A0A0A; color: #FFFBF2; }
+.contact-bottom .whatsapp-link,
+.contact-bottom .email-link { color: #0A0A0A; border-color: #0A0A0A60; }
+.social-row { border-color: #0A0A0A40; color: #0A0A0A; }
+.contact-placeholder { display: inline-block; padding: 2px 8px; border: 1px dashed currentColor; font-weight: 600; letter-spacing: .04em; background: #0A0A0A0d; }
+
+footer { background: #FFFBF2; color: #0A0A0A; }
+footer a { color: #0A0A0A; }
+footer a:hover { color: #ED171B; }
+.footer-wordmark.footer-logo-link { border-bottom: 0; }
+.footer-logo { height: 72px; width: auto; }
+footer > div, footer > div span { color: #0A0A0A; }
+
+@media (max-width: 760px) {
+  .brand-logo { height: 32px; }
+  .hero-logo { width: min(300px, 70vw); }
+  .hero-lead { font-size: 13px; }
+  .footer-logo { height: 56px; }
+}
