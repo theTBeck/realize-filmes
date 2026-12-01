@@ -40,7 +40,7 @@ Origem, deixada no lugar:
 4. A marca de apresentação na página é Realize Filmes. E-mail, WhatsApp e Instagram do Photon não entram. Os contatos da Realize ficam vazios até o Mestre passar.
 5. A referência visual é https://www.jasonbergh.com/. O back-end dela não foi copiado.
 6. A praça escrita na página é Belém, Pará, Brasil.
-7. A landing está publicada em https://thetbec.github.io/realize-filmes/pt/ . O repositório é https://github.com/theTBeck/realize-filmes . O estudo do logotipo está em https://thetbec.github.io/realize-filmes/estudo/ .
+7. A landing está publicada em https://thetbeck.github.io/realize-filmes/pt/ . O repositório é https://github.com/theTBeck/realize-filmes . O estudo do logotipo está em https://thetbeck.github.io/realize-filmes/estudo/ .
 
 ## Landing oficial
 

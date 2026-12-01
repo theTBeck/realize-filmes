@@ -6,8 +6,8 @@ rotas `/pt/`, `/en/` e `/it/`.
 
 Cânone do cliente: `..\DOCUMENTO-MESTRE.md`.
 
-Publicação: https://thetbec.github.io/realize-filmes/pt/
-Estudo do logotipo: https://thetbec.github.io/realize-filmes/estudo/
+Publicação: https://thetbeck.github.io/realize-filmes/pt/
+Estudo do logotipo: https://thetbeck.github.io/realize-filmes/estudo/
 Repositório: https://github.com/theTBeck/realize-filmes
 
 ## Rodar
